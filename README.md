@@ -8,8 +8,7 @@ This repository contains code and resources to reproduce the analyses and evalua
 
 If you use this code, please cite:
 
->Borges DGF, Coutinho ER, Santos-Silva R, Cerqueira-Silva T, Florentino PTV, Marcilio I, Ramos PIP, Barral-Netto M, Landau L, Coutinho ALGA, Barreto ME, Pinho STR, Andrade RFS.
-Early detection of dengue outbreaks from routine primary health care records: evaluation by an extended version of the Mixed Model of Artificial Intelligence and Next-Generation (MMAING). (under revision).  ￼
+>Borges, D.G.F., Coutinho, E.R., Santos-Silva, R. et al. Early detection of dengue outbreaks from routine primary health care records: evaluation by an extended version of the Mixed Model of Artificial Intelligence and Next-Generation (MMAING). BMC Med Res Methodol 26, 254 (2026). https://doi.org/10.1186/s12874-026-02976-0
 
 Contributing authors
 	•	Dérick G. F. Borges
